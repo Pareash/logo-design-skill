@@ -21,7 +21,7 @@ distinctiveness testing (fame and uniqueness), trademark clearance, stakeholder 
 
 ## What's inside
 ```
-logo-design/
+skills/logo-design/
 ├── SKILL.md                         the workflow, rules, rubric
 ├── references/
 │   ├── process-map.md               14 stages from case-for-change to measuring, with gates and failure modes
@@ -45,18 +45,30 @@ logo-design/
 Team/Enterprise: an owner must enable Skills and code execution in organization settings first.
 Skills enabled on Claude.ai also sync to Claude Code when you sign in with the same account.
 
-### Claude Code
+### Claude Code — straight from this repo (recommended)
+Inside Claude Code, run:
+```
+/plugin marketplace add Pareash/logo-design-skill
+/plugin install logo-design@pareash-skills
+```
+Updates arrive with `/plugin marketplace update pareash-skills`.
+
+### Any agent (Claude Code, Cursor, Codex, Copilot, Gemini CLI…) — one command
+```bash
+npx skills add Pareash/logo-design-skill
+```
+
+### Manual
 ```bash
 git clone https://github.com/Pareash/logo-design-skill
-cp -r logo-design-skill/logo-design ~/.claude/skills/
+cp -r logo-design-skill/skills/logo-design ~/.claude/skills/
 ```
-Then run `/skills` to check it's listed.
 
 ### Script requirements (Claude Code / local use)
 ```bash
 pip install fonttools uharfbuzz pillow
 # librsvg:  apt install librsvg2-bin   |   brew install librsvg
-bash ~/.claude/skills/logo-design/scripts/get_fonts.sh
+bash <skill folder>/scripts/get_fonts.sh
 ```
 Note: GitHub's green "Download ZIP" button gives the whole repo, which Claude.ai won't accept
 as a skill. Use `logo-design.zip` instead.

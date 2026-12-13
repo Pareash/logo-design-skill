@@ -1,0 +1,10 @@
+{
+  "name": "logo-design",
+  "description": "Design, critique and redesign logos like a top identity studio: insight first, real vector type, tested before showing.",
+  "version": "0.2.0",
+  "author": { "name": "Paresh", "url": "https://github.com/Pareash" },
+  "homepage": "https://github.com/Pareash/logo-design-skill",
+  "repository": "https://github.com/Pareash/logo-design-skill",
+  "license": "MIT",
+  "keywords": ["logo", "branding", "identity", "wordmark", "design", "svg"]
+}
