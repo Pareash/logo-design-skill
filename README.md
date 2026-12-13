@@ -35,15 +35,31 @@ logo-design/
 ```
 
 ## Install
-**Claude Code:** copy `logo-design/` into `~/.claude/skills/` (or your project's `.claude/skills/`).
-**Claude.ai:** zip the `logo-design` folder and upload it under Settings → Capabilities → Skills.
 
-Requirements for the scripts:
+### Claude.ai (web, desktop, mobile)
+1. Download **[logo-design.zip](logo-design.zip)** from this repo (click it, then the download button).
+2. In Claude, make sure **Settings → Capabilities → Code execution and file creation** is on.
+3. Go to **Customize → Skills**, click **+**, then **Create skill → Upload a skill**, and choose the ZIP.
+4. Toggle the skill on. Claude uses it automatically when you ask for a logo.
+
+Team/Enterprise: an owner must enable Skills and code execution in organization settings first.
+Skills enabled on Claude.ai also sync to Claude Code when you sign in with the same account.
+
+### Claude Code
+```bash
+git clone https://github.com/Pareash/logo-design-skill
+cp -r logo-design-skill/logo-design ~/.claude/skills/
+```
+Then run `/skills` to check it's listed.
+
+### Script requirements (Claude Code / local use)
 ```bash
 pip install fonttools uharfbuzz pillow
 # librsvg:  apt install librsvg2-bin   |   brew install librsvg
-bash logo-design/scripts/get_fonts.sh
+bash ~/.claude/skills/logo-design/scripts/get_fonts.sh
 ```
+Note: GitHub's green "Download ZIP" button gives the whole repo, which Claude.ai won't accept
+as a skill. Use `logo-design.zip` instead.
 
 ## Use
 Just ask: *"Design a logo for Kosh, a cash-flow app for Indian small businesses."*

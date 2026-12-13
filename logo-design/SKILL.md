@@ -1,6 +1,6 @@
 ---
 name: logo-design
-description: Design, critique and redesign logos the way top identity studios do — business problem first, one insight, a mark found inside the name or product, built as real vector paths, rendered and tested before it is shown. Use whenever someone wants a logo, wordmark, monogram, symbol, app icon or brand mark designed, redesigned, refreshed, critiqued or compared, asks for logo ideas or concepts, or is naming or branding a new company, product or app — even if they never say "logo".
+description: Designs, critiques and redesigns logos like a top identity studio: insight first, real vector type, tested before showing. Use for any logo, wordmark, icon or brand mark request.
 ---
 
 # Logo Design
